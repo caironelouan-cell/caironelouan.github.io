@@ -305,3 +305,260 @@ body {
         grid-template-columns: 1fr;
     }
 }
+
+/* =========================================================
+   STYLES DES PAGES INTERNES (Parcours, Expériences, Compétences, Contact)
+   ========================================================= */
+
+.page-header {
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+.page-header h1 {
+    font-size: 2.2rem;
+    color: #000000;
+    margin-bottom: 0.5rem;
+}
+
+.page-subtitle {
+    font-size: 1.1rem;
+    color: #1e3a8a;
+    font-weight: 600;
+}
+
+/* --- FRISE CHRONOLOGIQUE (Parcours & Expériences) --- */
+.timeline {
+    position: relative;
+    max-width: 900px;
+    margin: 0 auto;
+    padding-left: 2rem;
+    border-left: 4px solid #1e3a8a;
+}
+
+.timeline-item {
+    position: relative;
+    background-color: #ffffff;
+    border: 2px solid #bfdbfe;
+    border-radius: 10px;
+    padding: 1.5rem 1.8rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+}
+
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    left: -2.65rem;
+    top: 1.6rem;
+    width: 16px;
+    height: 16px;
+    background-color: #1e3a8a;
+    border: 3px solid #dbeafe;
+    border-radius: 50%;
+}
+
+.timeline-date {
+    display: inline-block;
+    background-color: #1e3a8a;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 0.9rem;
+    padding: 0.3rem 0.85rem;
+    border-radius: 20px;
+    margin-bottom: 0.8rem;
+}
+
+.timeline-item h2 {
+    font-size: 1.35rem;
+    color: #000000;
+    margin-bottom: 0.3rem;
+}
+
+.timeline-place {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #1e3a8a;
+    margin-bottom: 0.8rem;
+}
+
+.timeline-details {
+    list-style-position: inside;
+    color: #000000;
+}
+
+.timeline-details li {
+    margin-bottom: 0.4rem;
+}
+
+/* Encadré engagements associatifs */
+.extra-box {
+    max-width: 900px;
+    margin: 2.5rem auto 0 auto;
+    background-color: #eff6ff;
+    border: 2px solid #1e3a8a;
+    border-radius: 10px;
+    padding: 1.5rem 1.8rem;
+}
+
+.extra-box h3 {
+    color: #1e3a8a;
+    margin-bottom: 0.6rem;
+    font-size: 1.2rem;
+}
+
+/* --- GRILLE DES COMPÉTENCES --- */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.8rem;
+}
+
+.skill-card {
+    background-color: #ffffff;
+    border: 2px solid #bfdbfe;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+    display: flex;
+    flex-direction: column;
+}
+
+.skill-card-header {
+    background-color: #1e3a8a;
+    color: #ffffff;
+    padding: 1rem 1.4rem;
+    font-size: 1.15rem;
+    font-weight: 600;
+}
+
+.skill-card-body {
+    padding: 1.4rem;
+    color: #000000;
+    flex: 1;
+}
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+}
+
+.skill-tag {
+    background-color: #eff6ff;
+    color: #000000;
+    border: 1px solid #93c5fd;
+    padding: 0.45rem 0.85rem;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+.skill-tag strong {
+    color: #1e3a8a;
+}
+
+/* --- PAGE CONTACT & VISIONNEUSE CV --- */
+.stage-banner {
+    background-color: #1e3a8a;
+    color: #ffffff;
+    padding: 1.4rem 1.8rem;
+    border-radius: 10px;
+    text-align: center;
+    margin-bottom: 2.5rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.stage-banner h2 {
+    font-size: 1.3rem;
+    margin-bottom: 0.4rem;
+}
+
+.contact-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+}
+
+.contact-card {
+    background-color: #ffffff;
+    border: 2px solid #bfdbfe;
+    border-radius: 10px;
+    padding: 1.4rem;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.contact-card h3 {
+    color: #1e3a8a;
+    margin-bottom: 0.5rem;
+    font-size: 1.15rem;
+}
+
+.contact-card a {
+    color: #000000;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.contact-card a:hover {
+    color: #1e3a8a;
+    text-decoration: underline;
+}
+
+.cv-section {
+    background-color: #ffffff;
+    border: 2px solid #1e3a8a;
+    border-radius: 10px;
+    padding: 2rem;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.cv-section h2 {
+    color: #000000;
+    margin-bottom: 1rem;
+}
+
+.cv-actions {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 1.8rem;
+}
+
+.btn-primary {
+    display: inline-block;
+    background-color: #1e3a8a;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: background-color 0.2s ease;
+    border: 1px solid #172554;
+}
+
+.btn-primary:hover {
+    background-color: #2563eb;
+}
+
+.cv-viewer {
+    width: 100%;
+    height: 750px;
+    border: 2px solid #bfdbfe;
+    border-radius: 8px;
+    background-color: #f8fafc;
+}
+
+@media (max-width: 800px) {
+    .skills-grid,
+    .contact-cards {
+        grid-template-columns: 1fr;
+    }
+    .cv-viewer {
+        height: 500px;
+    }
+}
