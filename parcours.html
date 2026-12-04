@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio d'Elouan CAIRON | Parcours académique</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-brand">Portfolio d'Elouan CAIRON</div>
+        <nav class="nav-menu">
+            <a href="index.html" class="nav-btn">Accueil</a>
+            <a href="parcours.html" class="nav-btn active">Parcours académique</a>
+            <a href="experiences.html" class="nav-btn">Expériences pro</a>
+            <a href="projets.html" class="nav-btn">Projets techniques</a>
+            <a href="competences.html" class="nav-btn">Compétences</a>
+            <a href="interets.html" class="nav-btn">Centres d'intérêt</a>
+            <a href="contact.html" class="nav-btn">Contact</a>
+        </nav>
+        <div class="lang-dropdown">
+            <button class="lang-btn" onclick="toggleLangMenu()">🌐 Langue ▾</button>
+            <div id="lang-menu" class="lang-content">
+                <a href="parcours.html" class="active-lang">🇫🇷 Français</a>
+                <a href="en/parcours.html">🇬🇧 English</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="page-header">
+            <h1>Parcours académique</h1>
+            <p class="page-subtitle">Formation en Génie Mécanique, Productique et Sciences de l'Ingénieur</p>
+        </div>
+
+        <div class="timeline">
+            <!-- Formation 1 -->
+            <div class="timeline-item">
+                <span class="timeline-date">Septembre 2025 à ce jour</span>
+                <h2>BUT Génie Mécanique et Productique (3ᵉ année)</h2>
+                <p class="timeline-place">IUT d'Orléans (45) — Spécialisation Management</p>
+                <ul class="timeline-details">
+                    <li>Conception mécanique (CAO), fabrication (FAO, usinage, procédés de mise en forme) et métrologie.</li>
+                    <li>Management de la production, amélioration continue (LEAN, 5S, 8D) et simulation de flux.</li>
+                </ul>
+            </div>
+
+            <!-- Formation 2 -->
+            <div class="timeline-item">
+                <span class="timeline-date">2023 – 2025</span>
+                <h2>Parcours des Écoles d'Ingénieurs Polytech (PEIP)</h2>
+                <p class="timeline-place">École Polytechnique de l'Université d'Orléans (45) — Prépa intégrée</p>
+                <ul class="timeline-details">
+                    <li>Formation scientifique pluridisciplinaire : mathématiques, physique, mécanique et informatique.</li>
+                    <li>Acquisition de méthodes de travail rigoureuses et réalisation de projets techniques en équipe.</li>
+                </ul>
+            </div>
+
+            <!-- Formation 3 -->
+            <div class="timeline-item">
+                <span class="timeline-date">2020 – 2023</span>
+                <h2>Baccalauréat Général — Mention Bien</h2>
+                <p class="timeline-place">Lycée de l'Essouriau, Les Ulis (91)</p>
+                <ul class="timeline-details">
+                    <li><strong>Spécialités :</strong> Mathématiques, Physique-Chimie.</li>
+                    <li><strong>Option :</strong> Mathématiques Expertes.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="extra-box">
+            <h3>Engagements associatifs durant ma scolarité (2020 – 2023)</h3>
+            <p>Bénévole actif au sein de la <strong>Maison des Lycéens (MDL)</strong>, du <strong>Conseil de Vie Lycéenne (CVL)</strong> et du <strong>Comité d'Éducation à la Santé et à la Citoyenneté (CESC)</strong>.</p>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <span>📧 Email : <a href="mailto:caironelouan@gmail.com">caironelouan@gmail.com</a></span>
+            <span class="separator">|</span>
+            <span>🔗 <a href="https://www.linkedin.com/in/ton-profil" target="_blank" rel="noopener noreferrer">Mon Profil LinkedIn</a></span>
+        </div>
+        <p class="copyright">© 2026 Elouan CAIRON - Tous droits réservés.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
