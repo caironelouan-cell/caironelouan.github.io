@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio d'Elouan CAIRON | Projets techniques</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-brand">Portfolio d'Elouan CAIRON</div>
+        <nav class="nav-menu">
+            <a href="index.html" class="nav-btn">Accueil</a>
+            <a href="parcours.html" class="nav-btn">Parcours académique</a>
+            <a href="experiences.html" class="nav-btn">Expériences pro</a>
+            <a href="projets.html" class="nav-btn active">Projets techniques</a>
+            <a href="competences.html" class="nav-btn">Compétences</a>
+            <a href="interets.html" class="nav-btn">Centres d'intérêt</a>
+            <a href="contact.html" class="nav-btn">Contact</a>
+        </nav>
+        <div class="lang-dropdown">
+            <button class="lang-btn" onclick="toggleLangMenu()">🌐 Langue ▾</button>
+            <div id="lang-menu" class="lang-content">
+                <a href="projets.html" class="active-lang">🇫🇷 Français</a>
+                <a href="en/projets.html">🇬🇧 English</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="page-header">
+            <h1>Projets techniques</h1>
+            <p class="page-subtitle">Conception mécanique, robotique, fabrication et essais réalisés durant mon cursus</p>
+        </div>
+
+        <!-- =======================================================
+             PROJET 1 : ROBOT MARCHEUR (BUT2)
+             ======================================================= -->
+        <article class="project-block">
+            <div class="project-header">
+                <h2>1. Projet Robot marcheur</h2>
+                <span class="project-badge">BUT2 — Génie Mécanique et Productique</span>
+            </div>
+            <div class="project-body">
+                <div class="project-description">
+                    <p><strong>Présentation du projet :</strong> [Explique ici en quelques lignes l'objectif du robot marcheur, la cinématique des pattes, la conception CAO sous Creo/SolidWorks, l'usinage ou l'impression 3D des pièces, et les tests de déplacement.]</p>
+                </div>
+
+                <h3 class="album-title">📸 Album photos & vidéos (cliquez sur une photo pour l'agrandir)</h3>
+                <div class="media-album">
+                    <!-- Photo 1 -->
+                    <div class="media-item">
+                        <img src="img/robot-but2-1.jpg" alt="Robot marcheur BUT2 - Modélisation CAO" onclick="openLightbox(this)">
+                    </div>
+                    <!-- Photo 2 -->
+                    <div class="media-item">
+                        <img src="img/robot-but2-2.jpg" alt="Robot marcheur BUT2 - Assemblage mécanique" onclick="openLightbox(this)">
+                    </div>
+                    <!-- Photo 3 -->
+                    <div class="media-item">
+                        <img src="img/robot-but2-3.jpg" alt="Robot marcheur BUT2 - Prototype final" onclick="openLightbox(this)">
+                    </div>
+                    <!-- Courte vidéo de démonstration -->
+                    <div class="media-item">
+                        <video controls preload="metadata">
+                            <source src="img/robot-but2-video.mp4" type="video/mp4">
+                            Votre navigateur ne supporte pas la vidéo.
+                        </video>
+                    </div>
+                </div>
+            </div>
+        </article>
+
+        <!-- =======================================================
+             PROJET 2 : PROJET ROBOT (PEIP1)
+             ======================================================= -->
+        <article class="project-block">
+            <div class="project-header">
+                <h2>2. Projet Robot</h2>
+                <span class="project-badge">PEIP1 — Polytech Orléans</span>
+            </div>
+            <div class="project-body">
+                <div class="project-description">
+                    <p><strong>Présentation du projet :</strong> [Décris ici brièvement le cahier des charges du robot de 1ʳᵉ année de prépa intégrée, le travail en équipe, l'architecture du châssis, les capteurs/actionneurs et le résultat obtenu.]</p>
+                </div>
+
+                <h3 class="album-title">📸 Album photos & vidéos (cliquez sur une photo pour l'agrandir)</h3>
+                <div class="media-album">
+                    <div class="media-item">
+                        <img src="img/robot-peip1-1.jpg" alt="Projet Robot PEIP1 - Conception" onclick="openLightbox(this)">
+                    </div>
+                    <div class="media-item">
+                        <img src="img/robot-peip1-2.jpg" alt="Projet Robot PEIP1 - Montage" onclick="openLightbox(this)">
+                    </div>
+                    <div class="media-item">
+                        <img src="img/robot-peip1-3.jpg" alt="Projet Robot PEIP1 - Vue d'ensemble" onclick="openLightbox(this)">
+                    </div>
+                    <div class="media-item">
+                        <video controls preload="metadata">
+                            <source src="img/robot-peip1-video.mp4" type="video/mp4">
+                            Votre navigateur ne supporte pas la vidéo.
+                        </video>
+                    </div>
+                </div>
+            </div>
+        </article>
+
+        <!-- =======================================================
+             PROJET 3 : PROJET MÉCANIQUE (PEIP2)
+             ======================================================= -->
+        <article class="project-block">
+            <div class="project-header">
+                <h2>3. Projet mécanique</h2>
+                <span class="project-badge">PEIP2 — Polytech Orléans</span>
+            </div>
+            <div class="project-body">
+                <div class="project-description">
+                    <p><strong>Présentation du projet :</strong> [Résume ici le système mécanique étudié ou conçu en 2ᵉ année de prépa intégrée, le dimensionnement, les calculs mécaniques et les essais réalisés.]</p>
+                </div>
+
+                <h3 class="album-title">📸 Album photos & vidéos (cliquez sur une photo pour l'agrandir)</h3>
+                <div class="media-album">
+                    <div class="media-item">
+                        <img src="img/meca-peip2-1.jpg" alt="Projet mécanique PEIP2 - Étude" onclick="openLightbox(this)">
+                    </div>
+                    <div class="media-item">
+                        <img src="img/meca-peip2-2.jpg" alt="Projet mécanique PEIP2 - Réalisation" onclick="openLightbox(this)">
+                    </div>
+                    <div class="media-item">
+                        <img src="img/meca-peip2-3.jpg" alt="Projet mécanique PEIP2 - Détail technique" onclick="openLightbox(this)">
+                    </div>
+                    <div class="media-item">
+                        <video controls preload="metadata">
+                            <source src="img/meca-peip2-video.mp4" type="video/mp4">
+                            Votre navigateur ne supporte pas la vidéo.
+                        </video>
+                    </div>
+                </div>
+            </div>
+        </article>
+
+        <!-- =======================================================
+             PROJET 4 : PIÈCE DE FONDERIE (BUT2)
+             ======================================================= -->
+        <article class="project-block">
+            <div class="project-header">
+                <h2>4. Projet Pièce de fonderie</h2>
+                <span class="project-badge">BUT2 — Génie Mécanique et Productique</span>
+            </div>
+            <div class="project-body">
+                <div class="project-description">
+                    <p><strong>Présentation du projet :</strong> [Explique ici le processus complet : conception de la pièce et des dépouilles, fabrication du moule en fonderie au sable, coulée du métal, parachèvement/usinage et contrôle métrologique.]</p>
+                </div>
+
+                <h3 class="album-title">📸 Album photos & vidéos (cliquez sur une photo pour l'agrandir)</h3>
+                <div class="media-album">
+                    <div class="media-item">
+                        <img src="img/fonderie-but2-1.jpg" alt="Pièce de fonderie BUT2 - Moule en sable" onclick="openLightbox(this)">
+                    </div>
+                    <div class="media-item">
+                        <img src="img/fonderie-but2-2.jpg" alt="Pièce de fonderie BUT2 - Coulée" onclick="openLightbox(this)">
+                    </div>
+                    <div class="media-item">
+                        <img src="img/fonderie-but2-3.jpg" alt="Pièce de fonderie BUT2 - Pièce finie" onclick="openLightbox(this)">
+                    </div>
+                    <div class="media-item">
+                        <video controls preload="metadata">
+                            <source src="img/fonderie-but2-video.mp4" type="video/mp4">
+                            Votre navigateur ne supporte pas la vidéo.
+                        </video>
+                    </div>
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <!-- Fenêtre modale pour afficher les photos en grand -->
+    <div id="photo-lightbox" class="lightbox" onclick="closeLightbox()">
+        <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+        <img id="lightbox-img" class="lightbox-img" src="" alt="" onclick="event.stopPropagation()">
+        <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <span>📧 Email : <a href="mailto:caironelouan@gmail.com">caironelouan@gmail.com</a></span>
+            <span class="separator">|</span>
+            <span>🔗 <a href="https://www.linkedin.com/in/elouan-cairon-ab008b3a6/" target="_blank" rel="noopener noreferrer">Mon Profil LinkedIn</a></span>
+        </div>
+        <p class="copyright">© 2026 Elouan CAIRON - Tous droits réservés.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
