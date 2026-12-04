@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio d'Elouan CAIRON | Centres d'intérêt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-brand">Portfolio d'Elouan CAIRON</div>
+        <nav class="nav-menu">
+            <a href="index.html" class="nav-btn">Accueil</a>
+            <a href="parcours.html" class="nav-btn">Parcours académique</a>
+            <a href="experiences.html" class="nav-btn">Expériences pro</a>
+            <a href="projets.html" class="nav-btn">Projets techniques</a>
+            <a href="competences.html" class="nav-btn">Compétences</a>
+            <a href="interets.html" class="nav-btn active">Centres d'intérêt</a>
+            <a href="contact.html" class="nav-btn">Contact</a>
+        </nav>
+        <div class="lang-dropdown">
+            <button class="lang-btn" onclick="toggleLangMenu()">🌐 Langue ▾</button>
+            <div id="lang-menu" class="lang-content">
+                <a href="interets.html" class="active-lang">🇫🇷 Français</a>
+                <a href="en/interets.html">🇬🇧 English</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="page-header">
+            <h1>Centres d'intérêt</h1>
+            <p class="page-subtitle">Engagement sportif, passions techniques et ouverture culturelle</p>
+        </div>
+
+        <div class="interests-grid">
+            <!-- Carte 1 : Rugby en club -->
+            <article class="interest-card">
+                <div class="interest-card-header">🏉 Rugby en club</div>
+                <div class="interest-img-wrapper">
+                    <img src="img/interet-rugby.jpg" alt="Équipe de rugby d'Elouan CAIRON" onclick="openLightbox(this)">
+                </div>
+                <div class="interest-card-body">
+                    <p>Pratique régulière du rugby en club. Ce sport collectif développe au quotidien mon <strong>esprit d'équipe</strong>, mon sens de la solidarité, la rigueur et l'engagement sur le terrain.</p>
+                    <p>Des valeurs que j'applique directement dans la conduite de mes projets techniques et en milieu industriel.</p>
+                </div>
+            </article>
+
+            <!-- Carte 2 : Aéronautique, Aérospatiale & Mécanique -->
+            <article class="interest-card">
+                <div class="interest-card-header">🚀 Aéronautique, Aérospatiale & Mécanique</div>
+                <div class="interest-img-wrapper">
+                    <img src="img/interet-aero.jpg" alt="Aéronautique, aérospatiale et mécanique" onclick="openLightbox(this)">
+                </div>
+                <div class="interest-card-body">
+                    <p>Passionné par les systèmes mécaniques complexes, l'ingénierie aéronautique et l'exploration spatiale.</p>
+                    <p>Cet intérêt nourrit ma curiosité technique et oriente mes choix de carrière, comme en témoignent mes expériences en amélioration continue chez <strong>UUDS AERO</strong> et mes projets de robotique.</p>
+                </div>
+            </article>
+
+            <!-- Carte 3 : Escalade & Course à pied -->
+            <article class="interest-card">
+                <div class="interest-card-header">🧗 Escalade & Course à pied</div>
+                <div class="interest-img-wrapper">
+                    <img src="img/interet-sport.jpg" alt="Escalade et course à pied" onclick="openLightbox(this)">
+                </div>
+                <div class="interest-card-body">
+                    <p><strong>Escalade :</strong> Une discipline qui demande concentration, gestion de l'effort et analyse précise pour résoudre chaque voie avec méthode.</p>
+                    <p><strong>Course à pied :</strong> Une pratique d'endurance idéale pour entretenir ma condition physique, ma persévérance et me fixer des objectifs réguliers.</p>
+                </div>
+            </article>
+
+            <!-- Carte 4 : Cinéma -->
+            <article class="interest-card">
+                <div class="interest-card-header">🎬 Cinéma</div>
+                <div class="interest-img-wrapper">
+                    <img src="img/interet-cinema.jpg" alt="Cinéma et réalisation" onclick="openLightbox(this)">
+                </div>
+                <div class="interest-card-body">
+                    <p>Grand intérêt pour le cinéma, la narration visuelle et les aspects techniques de réalisation et de montage vidéo.</p>
+                    <p>Une source d'ouverture culturelle et de créativité qui m'a notamment servi pour concevoir et monter ma vidéo de présentation.</p>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- Fenêtre modale pour afficher les photos en grand -->
+    <div id="photo-lightbox" class="lightbox" onclick="closeLightbox()">
+        <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+        <img id="lightbox-img" class="lightbox-img" src="" alt="" onclick="event.stopPropagation()">
+        <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <span>📧 Email : <a href="mailto:caironelouan@gmail.com">caironelouan@gmail.com</a></span>
+            <span class="separator">|</span>
+            <span>🔗 <a href="https://www.linkedin.com/in/elouan-cairon-ab008b3a6/" target="_blank" rel="noopener noreferrer">Mon Profil LinkedIn</a></span>
+        </div>
+        <p class="copyright">© 2026 Elouan CAIRON - Tous droits réservés.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
