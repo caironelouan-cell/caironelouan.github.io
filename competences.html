@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio d'Elouan CAIRON | Compétences</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-brand">Portfolio d'Elouan CAIRON</div>
+        <nav class="nav-menu">
+            <a href="index.html" class="nav-btn">Accueil</a>
+            <a href="parcours.html" class="nav-btn">Parcours académique</a>
+            <a href="experiences.html" class="nav-btn">Expériences pro</a>
+            <a href="projets.html" class="nav-btn">Projets techniques</a>
+            <a href="competences.html" class="nav-btn active">Compétences</a>
+            <a href="interets.html" class="nav-btn">Centres d'intérêt</a>
+            <a href="contact.html" class="nav-btn">Contact</a>
+        </nav>
+        <div class="lang-dropdown">
+            <button class="lang-btn" onclick="toggleLangMenu()">🌐 Langue ▾</button>
+            <div id="lang-menu" class="lang-content">
+                <a href="competences.html" class="active-lang">🇫🇷 Français</a>
+                <a href="en/competences.html">🇬🇧 English</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="page-header">
+            <h1>Compétences techniques, Langues & Certifications</h1>
+            <p class="page-subtitle">Savoir-faire en conception mécanique, fabrication, amélioration continue et gestion de production</p>
+        </div>
+
+        <div class="skills-grid">
+            <!-- Bloc 1 : CAO -->
+            <div class="skill-card">
+                <div class="skill-card-header">CAO & Modélisation 3D</div>
+                <div class="skill-card-body">
+                    <div class="skill-tags">
+                        <span class="skill-tag"><strong>Creo</strong> (Intermédiaire)</span>
+                        <span class="skill-tag"><strong>SolidWorks</strong> (Débutant)</span>
+                        <span class="skill-tag"><strong>CATIA</strong> (Débutant)</span>
+                        <span class="skill-tag"><strong>Kazaplan</strong> (Implantation 3D)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bloc 2 : FAO & Production -->
+            <div class="skill-card">
+                <div class="skill-card-header">FAO, Fabrication & Métrologie</div>
+                <div class="skill-card-body">
+                    <div class="skill-tags">
+                        <span class="skill-tag"><strong>TopSolid</strong> (FAO)</span>
+                        <span class="skill-tag">Usinage CN & machines traditionnelles</span>
+                        <span class="skill-tag">Découpe plasma, jet d'eau & laser</span>
+                        <span class="skill-tag">Fonderie au sable</span>
+                        <span class="skill-tag">Métrologie (Palpeur & Scanbox)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bloc 3 : Management de la production -->
+            <div class="skill-card">
+                <div class="skill-card-header">Management de la production & Qualité</div>
+                <div class="skill-card-body">
+                    <div class="skill-tags">
+                        <span class="skill-tag"><strong>Witness</strong> (Simulation de flux)</span>
+                        <span class="skill-tag">Amélioration continue</span>
+                        <span class="skill-tag">Méthode <strong>LEAN</strong></span>
+                        <span class="skill-tag">Démarche <strong>5S</strong></span>
+                        <span class="skill-tag">Résolution de problèmes <strong>8D</strong></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bloc 4 : Bureautique -->
+            <div class="skill-card">
+                <div class="skill-card-header">Outils numériques & Bureautique</div>
+                <div class="skill-card-body">
+                    <div class="skill-tags">
+                        <span class="skill-tag"><strong>Microsoft Excel</strong></span>
+                        <span class="skill-tag"><strong>Microsoft Word</strong></span>
+                        <span class="skill-tag"><strong>Microsoft PowerPoint</strong></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bloc 5 : Langues -->
+            <div class="skill-card">
+                <div class="skill-card-header">Langues</div>
+                <div class="skill-card-body">
+                    <div class="skill-tags">
+                        <span class="skill-tag">🇬🇧 <strong>Anglais : Niveau C1 (Courant)</strong> — TOEIC blanc : 955 / 990</span>
+                        <span class="skill-tag">🇪🇸 <strong>Espagnol :</strong> Niveau A2</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bloc 6 : Certifications -->
+            <div class="skill-card">
+                <div class="skill-card-header">Certifications & Habilitations</div>
+                <div class="skill-card-body">
+                    <div class="skill-tags">
+                        <span class="skill-tag">🚗 <strong>Permis B</strong></span>
+                        <span class="skill-tag">🩺 <strong>PSC1</strong> (Prévention et Secours Civiques de niveau 1)</span>
+                        <span class="skill-tag">🧯 <strong>Diplôme de gestion du feu</strong></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <span>📧 Email : <a href="mailto:caironelouan@gmail.com">caironelouan@gmail.com</a></span>
+            <span class="separator">|</span>
+            <span>🔗 <a href="https://www.linkedin.com/in/ton-profil" target="_blank" rel="noopener noreferrer">Mon Profil LinkedIn</a></span>
+        </div>
+        <p class="copyright">© 2026 Elouan CAIRON - Tous droits réservés.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
