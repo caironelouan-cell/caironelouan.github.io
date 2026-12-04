@@ -593,3 +593,153 @@ body {
         flex-direction: column;
     }
 }
+/* =========================================================
+   STYLES DE LA PAGE PROJETS TECHNIQUES & ALBUMS MÉDIAS
+   ========================================================= */
+
+.project-block {
+    background-color: #ffffff;
+    border: 2px solid #bfdbfe;
+    border-radius: 10px;
+    margin-bottom: 2.5rem;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.project-header {
+    background-color: #1e3a8a;
+    color: #ffffff;
+    padding: 1.2rem 1.8rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+}
+
+.project-header h2 {
+    font-size: 1.4rem;
+    margin: 0;
+    color: #ffffff;
+}
+
+.project-badge {
+    background-color: #dbeafe;
+    color: #1e3a8a;
+    font-weight: 700;
+    font-size: 0.85rem;
+    padding: 0.3rem 0.85rem;
+    border-radius: 20px;
+}
+
+.project-body {
+    padding: 1.8rem;
+}
+
+.project-description {
+    background-color: #f8fafc;
+    border-left: 4px solid #1e3a8a;
+    padding: 1rem 1.4rem;
+    border-radius: 0 8px 8px 0;
+    margin-bottom: 1.8rem;
+    color: #000000;
+}
+
+.project-description p {
+    margin-bottom: 0.5rem;
+}
+
+.project-description p:last-child {
+    margin-bottom: 0;
+}
+
+.album-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #1e3a8a;
+    margin-bottom: 1rem;
+}
+
+/* Grille de l'album photos et vidéos */
+.media-album {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 1rem;
+}
+
+.media-item {
+    position: relative;
+    height: 180px;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 2px solid #dbeafe;
+    background-color: #eff6ff;
+}
+
+.media-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    cursor: zoom-in;
+    transition: transform 0.3s ease;
+    display: block;
+}
+
+.media-item img:hover {
+    transform: scale(1.06);
+}
+
+.media-item video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    background-color: #000000;
+    display: block;
+}
+
+/* Fenêtre d'agrandissement photo (Lightbox) */
+.lightbox {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.88);
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 1.5rem;
+}
+
+.lightbox.show {
+    display: flex;
+}
+
+.lightbox-img {
+    max-width: 90%;
+    max-height: 80vh;
+    border-radius: 8px;
+    border: 3px solid #ffffff;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+}
+
+.lightbox-caption {
+    color: #ffffff;
+    margin-top: 1rem;
+    font-size: 1rem;
+    text-align: center;
+}
+
+.lightbox-close {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    color: #ffffff;
+    font-size: 2.5rem;
+    font-weight: bold;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.lightbox-close:hover {
+    color: #93c5fd;
+}
