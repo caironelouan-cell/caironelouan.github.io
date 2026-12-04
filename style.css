@@ -743,3 +743,77 @@ body {
 .lightbox-close:hover {
     color: #93c5fd;
 }
+/* =========================================================
+   STYLES DE LA PAGE CENTRES D'INTÉRÊT
+   ========================================================= */
+
+.interests-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+}
+
+.interest-card {
+    background-color: #ffffff;
+    border: 2px solid #bfdbfe;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.interest-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.interest-card-header {
+    background-color: #1e3a8a;
+    color: #ffffff;
+    padding: 1rem 1.5rem;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.interest-img-wrapper {
+    width: 100%;
+    height: 230px;
+    background-color: #eff6ff;
+    overflow: hidden;
+    border-bottom: 2px solid #bfdbfe;
+}
+
+.interest-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    cursor: zoom-in;
+    transition: transform 0.3s ease;
+    display: block;
+}
+
+.interest-img-wrapper img:hover {
+    transform: scale(1.04);
+}
+
+.interest-card-body {
+    padding: 1.4rem 1.5rem;
+    color: #000000;
+    flex: 1;
+}
+
+.interest-card-body p {
+    margin-bottom: 0.6rem;
+}
+
+.interest-card-body p:last-child {
+    margin-bottom: 0;
+}
+
+@media (max-width: 800px) {
+    .interests-grid {
+        grid-template-columns: 1fr;
+    }
+}
