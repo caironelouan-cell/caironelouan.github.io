@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio d'Elouan CAIRON | Contact & CV</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-brand">Portfolio d'Elouan CAIRON</div>
+        <nav class="nav-menu">
+            <a href="index.html" class="nav-btn">Accueil</a>
+            <a href="parcours.html" class="nav-btn">Parcours académique</a>
+            <a href="experiences.html" class="nav-btn">Expériences pro</a>
+            <a href="projets.html" class="nav-btn">Projets techniques</a>
+            <a href="competences.html" class="nav-btn">Compétences</a>
+            <a href="interets.html" class="nav-btn">Centres d'intérêt</a>
+            <a href="contact.html" class="nav-btn active">Contact</a>
+        </nav>
+        <div class="lang-dropdown">
+            <button class="lang-btn" onclick="toggleLangMenu()">🌐 Langue ▾</button>
+            <div id="lang-menu" class="lang-content">
+                <a href="contact.html" class="active-lang">🇫🇷 Français</a>
+                <a href="en/contact.html">🇬🇧 English</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="page-header">
+            <h1>Contact & Curriculum Vitae</h1>
+            <p class="page-subtitle">N'hésitez pas à me contacter pour échanger autour d'une opportunité de stage ou d'un projet</p>
+        </div>
+
+        <!-- Bannière recherche de stage -->
+        <div class="stage-banner">
+            <h2>🎯 Recherche de stage de fin de BUT Génie Mécanique et Productique</h2>
+            <p>Durée : <strong>14 semaines minimum</strong> — Période : <strong>du 22 mars au 25 juin 2027</strong></p>
+        </div>
+
+        <!-- Coordonnées -->
+        <div class="contact-cards">
+            <div class="contact-card">
+                <h3>📧 Adresse Email</h3>
+                <p><a href="mailto:caironelouan@gmail.com">caironelouan@gmail.com</a></p>
+            </div>
+
+            <div class="contact-card">
+                <h3>📱 Téléphone</h3>
+                <p><a href="tel:+33780835449">07 80 83 54 49</a></p>
+            </div>
+
+            <div class="contact-card">
+                <h3>📍 Mobilité / Localisation</h3>
+                <p>Orléans (45) / Région parisienne</p>
+            </div>
+
+            <div class="contact-card">
+                <h3>🔗 Réseau professionnel</h3>
+                <p><a href="https://www.linkedin.com/in/ton-profil" target="_blank" rel="noopener noreferrer">Voir mon profil LinkedIn</a></p>
+            </div>
+        </div>
+
+        <!-- Section Consultation et Téléchargement du CV -->
+        <section class="cv-section">
+            <h2>Mon Curriculum Vitae</h2>
+            <div class="cv-actions">
+                <a href="CV_Elouan_CAIRON.pdf" download="CV_Elouan_CAIRON.pdf" class="btn-primary">⬇️ Télécharger mon CV (PDF)</a>
+                <a href="CV_Elouan_CAIRON.pdf" target="_blank" rel="noopener noreferrer" class="btn-primary">🔍 Ouvrir en plein écran</a>
+            </div>
+
+            <!-- Aperçu direct du PDF sur la page -->
+            <iframe src="CV_Elouan_CAIRON.pdf" class="cv-viewer" title="CV d'Elouan CAIRON">
+                Votre navigateur ne permet pas l'affichage direct du PDF. Vous pouvez le télécharger via le bouton ci-dessus.
+            </iframe>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <span>📧 Email : <a href="mailto:caironelouan@gmail.com">caironelouan@gmail.com</a></span>
+            <span class="separator">|</span>
+            <span>🔗 <a href="https://www.linkedin.com/in/ton-profil" target="_blank" rel="noopener noreferrer">Mon Profil LinkedIn</a></span>
+        </div>
+        <p class="copyright">© 2026 Elouan CAIRON - Tous droits réservés.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
