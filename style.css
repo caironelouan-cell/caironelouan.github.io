@@ -562,3 +562,34 @@ body {
         height: 500px;
     }
 }
+/* --- ALIGNEMENT DES LOGOS DANS LE PARCOURS --- */
+.timeline-header-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1.5rem;
+    margin-bottom: 0.8rem;
+}
+
+.timeline-logos {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    flex-shrink: 0;
+}
+
+.school-logo {
+    height: 55px;
+    width: auto;
+    max-width: 130px;
+    object-fit: contain;
+    background-color: #ffffff;
+    padding: 4px;
+    border-radius: 6px;
+}
+
+@media (max-width: 650px) {
+    .timeline-header-row {
+        flex-direction: column;
+    }
+}
